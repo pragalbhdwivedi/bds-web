@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:04:20.632Z",
+  "generatedAt": "2027-01-01T02:04:20.423Z",
   "window": {
     "daysBefore": 5,
     "daysAfter": 2
@@ -11,62 +11,6 @@
     "national"
   ],
   "resolvedEvents": [
-    {
-      "id": "newyear",
-      "name": "New Year",
-      "importance": "national",
-      "themeId": "national",
-      "startDate": "2026-01-01",
-      "endDate": "2026-01-01"
-    },
-    {
-      "id": "republicday",
-      "name": "Republic Day",
-      "importance": "national",
-      "themeId": "national",
-      "startDate": "2026-01-26",
-      "endDate": "2026-01-26"
-    },
-    {
-      "id": "independenceday",
-      "name": "Independence Day",
-      "importance": "national",
-      "themeId": "national",
-      "startDate": "2026-08-15",
-      "endDate": "2026-08-15"
-    },
-    {
-      "id": "gandhijayanti",
-      "name": "Gandhi Jayanti",
-      "importance": "national",
-      "themeId": "national",
-      "startDate": "2026-10-02",
-      "endDate": "2026-10-02"
-    },
-    {
-      "id": "foundersday",
-      "name": "Founders Day",
-      "importance": "school",
-      "themeId": "founders",
-      "startDate": "2026-11-25",
-      "endDate": "2026-11-25"
-    },
-    {
-      "id": "christmaseve",
-      "name": "Christmas Eve",
-      "importance": "religious_secondary",
-      "themeId": "christmas",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24"
-    },
-    {
-      "id": "christmas",
-      "name": "Christmas",
-      "importance": "religious_major",
-      "themeId": "christmas",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-25"
-    },
     {
       "id": "newyear",
       "name": "New Year",
@@ -210,6 +154,62 @@
       "themeId": "christmas",
       "startDate": "2027-12-25",
       "endDate": "2027-12-25"
+    },
+    {
+      "id": "newyear",
+      "name": "New Year",
+      "importance": "national",
+      "themeId": "national",
+      "startDate": "2028-01-01",
+      "endDate": "2028-01-01"
+    },
+    {
+      "id": "republicday",
+      "name": "Republic Day",
+      "importance": "national",
+      "themeId": "national",
+      "startDate": "2028-01-26",
+      "endDate": "2028-01-26"
+    },
+    {
+      "id": "independenceday",
+      "name": "Independence Day",
+      "importance": "national",
+      "themeId": "national",
+      "startDate": "2028-08-15",
+      "endDate": "2028-08-15"
+    },
+    {
+      "id": "gandhijayanti",
+      "name": "Gandhi Jayanti",
+      "importance": "national",
+      "themeId": "national",
+      "startDate": "2028-10-02",
+      "endDate": "2028-10-02"
+    },
+    {
+      "id": "foundersday",
+      "name": "Founders Day",
+      "importance": "school",
+      "themeId": "founders",
+      "startDate": "2028-11-25",
+      "endDate": "2028-11-25"
+    },
+    {
+      "id": "christmaseve",
+      "name": "Christmas Eve",
+      "importance": "religious_secondary",
+      "themeId": "christmas",
+      "startDate": "2028-12-24",
+      "endDate": "2028-12-24"
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "importance": "religious_major",
+      "themeId": "christmas",
+      "startDate": "2028-12-25",
+      "endDate": "2028-12-25"
     }
   ]
 }
